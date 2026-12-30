@@ -1,0 +1,18 @@
+README.md
+  h_e22266c9d13c8d 1-3,5-11,13,15-17,19-30
+assets/ecosystems.svg
+  h_e22266c9d13c8d 1-37
+assets/profile-hero.svg
+  h_e22266c9d13c8d 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "99b7e12bc9c6692bbc1c9b0474235f4c63415e6d",
+  "prompts": {},
+  "humans": {
+    "h_e22266c9d13c8d": {
+      "author": "srvcpzc035AX <srvcpzc035AX@axd9c0w40lvm.central.inditex.grp>"
+    }
+  }
+}
