@@ -1,17 +1,30 @@
-### Javier Tébar
+<p align="center">
+  <img src="assets/profile-hero.svg" alt="Javier Tébar — Color Science, Creative Tooling &amp; Deterministic AI Engineering" width="100%" />
+</p>
 
-Software engineer focused on **imaging pipelines, color management, creative workflow automation, and AI-assisted tooling**.
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-2024-0f172a?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Swift-Metal%20%2F%20CoreML-f05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/Python-3.12+-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-React%20%2F%20WebGPU-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Local--First-Zero%20Cloud%20Lock--in-059669?style=flat-square" alt="Local-First" />
+</p>
 
-#### What I build
-- **Imaging & color systems** — automated color correction, spectrophotometric workflows, and headless image processing pipelines.
-- **Creative workflow automation** — CLI bridges, desktop integrations, and plugins connecting tools like Photoshop and Capture One with modern scripts and APIs.
-- **AI & developer tooling** — MCP servers, local agent workflows, and structured automation tooling.
-- **Web & desktop apps** — internal dashboards and production tools built with TypeScript, React, Next.js, and Electron.
+Software engineer building **imaging pipelines, color-science engines, native macOS creative tools, and deterministic harnesses for AI coding agents**.
 
-#### Core stack
-- **Languages:** Python, TypeScript, JavaScript, AppleScript
-- **Frontend & Desktop:** React, Next.js, Electron, Tailwind CSS
-- **Backend & Data:** Node.js, SQLite, REST / MCP
+<p align="center">
+  <img src="assets/ecosystems.svg" alt="Engineering Focus Areas" width="100%" />
+</p>
 
-#### Note on repositories
-Most of my day-to-day work lives in private repositories for production imaging and internal tooling. Public tools and experiments will be published here over time.
+### Core Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Systems & GPU** | Rust 2024, `wgpu`/WGSL, Metal, WASM + WebGPU, SQLite WAL, macOS Seatbelt |
+| **Apple Native & Vision** | Swift 5.9/6, SwiftUI, AppKit, AVFoundation, CoreML, Apple Vision |
+| **Imaging & Color Science** | Python 3.12, OpenCV, NumPy, `colour-science`, CIELAB/ΔE2000, ACEScg, ICC/LUT |
+| **Web & Tooling** | TypeScript, React 19, Next.js, Vite, WebGL2, Node.js ESM, Adobe UXP, MCP |
+
+### Note on Repositories
+
+Most of my active projects live in **private repositories** while they mature and stabilize. Public open-source releases and technical write-ups will be published here over time.

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 332" width="1200" height="332" role="img" aria-label="Engineering Focus Areas">
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="1199" height="331" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="40" y="40" class="sans" font-size="18" font-weight="700" fill="#0f172a">Engineering Focus Areas</text>
+  <text x="40" y="61" class="sans" font-size="12.5" fill="#64748b">Private production work organized around four local-first technical domains</text>
+  <g transform="translate(40.0, 88.0)">
+    <rect x="0" y="0" width="550.0" height="92" rx="10" fill="#ecfeff" stroke="#67e8f9" stroke-width="1.2"/>
+    <text x="16" y="24" class="mono" font-size="10" font-weight="700" fill="#0e7490">DOMAIN 01</text>
+    <text x="16" y="46" class="sans" font-size="14" font-weight="700" fill="#0f172a">Color Science &amp; RAW</text>
+    <text x="16" y="66" class="sans" font-size="11.2" fill="#475569">Linear ACEScg pipelines, ColorChecker SG</text>
+    <text x="16" y="81" class="sans" font-size="11" fill="#64748b">calibration, spectrophotometry &amp; GPU render.</text>
+  </g>
+  <g transform="translate(610.0, 88.0)">
+    <rect x="0" y="0" width="550.0" height="92" rx="10" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="1.2"/>
+    <text x="16" y="24" class="mono" font-size="10" font-weight="700" fill="#be185d">DOMAIN 02</text>
+    <text x="16" y="46" class="sans" font-size="14" font-weight="700" fill="#0f172a">Retouching &amp; Creative</text>
+    <text x="16" y="66" class="sans" font-size="11.2" fill="#475569">Photoshop UXP/MCP bridges, additive PSD</text>
+    <text x="16" y="81" class="sans" font-size="11" fill="#64748b">skills, AI registration &amp; Metal video studios.</text>
+  </g>
+  <g transform="translate(40.0, 198.0)">
+    <rect x="0" y="0" width="550.0" height="92" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+    <text x="16" y="24" class="mono" font-size="10" font-weight="700" fill="#1d4ed8">DOMAIN 03</text>
+    <text x="16" y="46" class="sans" font-size="14" font-weight="700" fill="#0f172a">Agent Tooling &amp; Search</text>
+    <text x="16" y="66" class="sans" font-size="11.2" fill="#475569">Deterministic harnesses, tree-sitter graphs,</text>
+    <text x="16" y="81" class="sans" font-size="11" fill="#64748b">anti-cheat gates &amp; multimodal visual search.</text>
+  </g>
+  <g transform="translate(610.0, 198.0)">
+    <rect x="0" y="0" width="550.0" height="92" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+    <text x="16" y="24" class="mono" font-size="10" font-weight="700" fill="#6d28d9">DOMAIN 04</text>
+    <text x="16" y="46" class="sans" font-size="14" font-weight="700" fill="#0f172a">Design Systems &amp; 3D</text>
+    <text x="16" y="66" class="sans" font-size="11.2" fill="#475569">OKLCH token libraries, motion choreography,</text>
+    <text x="16" y="81" class="sans" font-size="11" fill="#64748b">pure WebGL2 engines &amp; shader laboratories.</text>
+  </g>
+</svg>

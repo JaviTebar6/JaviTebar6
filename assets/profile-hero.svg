@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Javier Tébar: Color Science, Creative Tooling &amp; Deterministic AI Engineering">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#162238" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111d33"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="16" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="308" rx="15.5" fill="url(#grid)" opacity="0.65"/>
+  <line x1="48" y1="1" x2="420" y2="1" stroke="url(#accentGrad)" stroke-width="2" opacity="0.9"/>
+  <g transform="translate(106, 114)">
+    <circle cx="0" cy="0" r="46" fill="#0f1d35" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="32" fill="none" stroke="#94a3b8" stroke-opacity="0.45" stroke-width="1.5"/>
+    <polygon points="0,-24 22,0 0,24 -22,0" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="6" fill="#38bdf8"/>
+  </g>
+  <text x="192" y="114" class="sans" font-size="48" font-weight="800" fill="#f8fafc" letter-spacing="-1">Javier Tébar</text>
+  <g transform="translate(562, 84)">
+    <rect x="0" y="0" width="172" height="28" rx="14" fill="#13223b" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="86.0" y="18.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#38bdf8">Imaging · AI · Rust</text>
+  </g>
+  <text x="192" y="149" class="sans" font-size="19" font-weight="400" fill="#cbd5e1">Color Science, Creative Tooling &amp; Deterministic AI Engineering</text>
+  <text x="192" y="176" class="mono" font-size="12" fill="#64748b">Rust 2024  ·  Swift / Metal  ·  Python  ·  TypeScript  ·  wgpu / WGSL  ·  MCP</text>
+  <g transform="translate(48, 214)">
+    <rect x="0" y="0" width="258" height="60" rx="10" fill="#0f1b30" stroke="#1e2f4a" stroke-width="1"/>
+    <text x="18" y="25" class="mono" font-size="14" font-weight="700" fill="#38bdf8">Color &amp; RAW Engines</text>
+    <text x="18" y="45" class="sans" font-size="11.5" fill="#94a3b8">ACEScg f32, CIELAB/ΔE00, EDR</text>
+  </g>
+  <g transform="translate(330, 214)">
+    <rect x="0" y="0" width="258" height="60" rx="10" fill="#0f1b30" stroke="#1e2f4a" stroke-width="1"/>
+    <text x="18" y="25" class="mono" font-size="14" font-weight="700" fill="#34d399">AI Agent Harnesses</text>
+    <text x="18" y="45" class="sans" font-size="11.5" fill="#94a3b8">Deterministic rules, AST &amp; MCP</text>
+  </g>
+  <g transform="translate(612, 214)">
+    <rect x="0" y="0" width="258" height="60" rx="10" fill="#0f1b30" stroke="#1e2f4a" stroke-width="1"/>
+    <text x="18" y="25" class="mono" font-size="14" font-weight="700" fill="#f472b6">Creative Automation</text>
+    <text x="18" y="45" class="sans" font-size="11.5" fill="#94a3b8">Photoshop UXP, Capture One, Video</text>
+  </g>
+  <g transform="translate(894, 214)">
+    <rect x="0" y="0" width="258" height="60" rx="10" fill="#0f1b30" stroke="#1e2f4a" stroke-width="1"/>
+    <text x="18" y="25" class="mono" font-size="14" font-weight="700" fill="#c084fc">Local-First macOS</text>
+    <text x="18" y="45" class="sans" font-size="11.5" fill="#94a3b8">Metal, CoreML, Apple Vision</text>
+  </g>
+</svg>
